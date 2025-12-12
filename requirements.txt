@@ -1,5 +1,6 @@
-streamlit==1.29.0
-tensorflow==2.15.0
-opencv-python-headless==4.8.1.78
-pillow==10.1.0
-numpy==1.26.2
+streamlit==1.41.1
+tensorflow==2.20.0
+opencv-python-headless==4.10.0.84
+pillow==11.0.0
+numpy==2.2.1
+protobuf==5.29.2
